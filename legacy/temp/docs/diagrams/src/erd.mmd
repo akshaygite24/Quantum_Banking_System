@@ -1,0 +1,22 @@
+erDiagram
+  accounts {
+    integer id PK
+    varchar(20) account_no
+    float balance
+    integer user_id
+  }
+  transactions {
+    integer id PK
+    integer from_account_id
+    integer to_account_id
+    float amount
+    datetime created_at
+  }
+  users {
+    integer id PK
+    varchar(80) username
+    varchar(255) password_hash
+  }
+  users ||--o{ accounts : user_id_to_id
+  accounts ||--o{ transactions : to_account_id_to_id
+  accounts ||--o{ transactions : from_account_id_to_id

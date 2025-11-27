@@ -1,0 +1,13 @@
+flowchart LR
+  U[User] --> L[POST /login]
+  L --> ORM[SQLAlchemy<br/>app/models.py]
+  ORM <--> DB[(SQLite)]
+  L --> Q1[secure_exchange LOGIN]
+  Q1 -->|key ok| SESS[Create Session]
+  Q1 -->|key short| POL[Policy: retry_then_block]
+  POL -->|retry| Q1
+  POL -->|exhausted| BLOCK[Block + 401]
+  SESS --> RESP[200 OK]
+  BLOCK --> RESP_FAIL[401 Denied]
+  RESP --> U
+  RESP_FAIL --> U

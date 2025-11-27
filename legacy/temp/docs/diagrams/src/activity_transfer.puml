@@ -1,0 +1,37 @@
+@startuml
+' Activity Diagram - Transfer Funds
+start
+:User initiates transfer (from_acc, to_acc, amount);
+if (Logged in?) then (no)
+  :Return error "Not logged in";
+  stop
+else (yes)
+  :Validate inputs;
+  if (Accounts valid and funds sufficient?) then (no)
+    :Return error;
+    stop
+  else (yes)
+    :Secure exchange via BB84 (OTP log);
+    if (cipher empty?) then (yes)
+      repeat
+        :Retry secure exchange;
+      repeat while (attempts < 2 and cipher empty)
+      if (still empty?) then (yes)
+        :Force logout;
+        :Return security failure;
+        stop
+      else (success)
+        :Proceed with transfer;
+      endif
+    else (success)
+      :Proceed with transfer;
+    endif
+    :Debit source account;
+    :Credit destination account;
+    :Insert Transaction record;
+    :Commit;
+    :Return success;
+    stop
+  endif
+endif
+@enduml

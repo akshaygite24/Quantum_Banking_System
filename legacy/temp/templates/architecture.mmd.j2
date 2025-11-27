@@ -1,0 +1,23 @@
+flowchart LR
+  subgraph Client
+    B[Browser UI]
+  end
+
+  subgraph Server[Flask Application]
+    R[Routes<br/>{{ routes }}]
+    C[Crypto Service<br/>{{ crypto }}<br/>bb84_round · gather_key_bits · secure_exchange]
+    P[Policy Enforcement<br/>SECURITY_POLICY, QKD_RETRY_ATTEMPTS<br/>{{ config }}]
+    M[Models/ORM<br/>{{ models }}]
+    CF[Config<br/>{{ config }}]
+  end
+
+  DB[(SQLite<br/>{{ db }})]
+
+  B <--> R
+  R --> C
+  R --> P
+  R --> M
+  R --> CF
+  C --> CF
+  P --> CF
+  M <--> DB

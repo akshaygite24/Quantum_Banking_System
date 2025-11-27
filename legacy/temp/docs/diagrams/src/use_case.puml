@@ -1,0 +1,38 @@
+@startuml
+' Use Case Diagram - Quantum Banking System
+left to right direction
+skinparam packageStyle rectangle
+
+actor Customer as Customer
+actor "Attacker (Eve)" as Eve
+
+rectangle "Quantum Banking System" {
+  usecase "Login" as UC_Login
+  usecase "View Balance" as UC_Balance
+  usecase "Transfer Funds" as UC_Transfer
+  usecase "View Transactions" as UC_Txns
+  usecase "Top-up (Dev)" as UC_Topup
+}
+
+Customer --> UC_Login
+Customer --> UC_Balance
+Customer --> UC_Transfer
+Customer --> UC_Txns
+Customer --> UC_Topup
+
+' Eve influences the secure exchange by intercept probability (simulated)
+Eve ..> UC_Login : Intercept (simulate)
+Eve ..> UC_Balance : Intercept (simulate)
+Eve ..> UC_Transfer : Intercept (simulate)
+
+note right of UC_Transfer
+  Transfer is protected by retry-then-strict QKD policy.
+  If key establishment fails after retries, block.
+end note
+
+note right of UC_Balance
+  Audit-first then soft-block on repeated failures
+  within the same session; forces logout.
+end note
+
+@enduml

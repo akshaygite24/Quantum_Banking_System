@@ -1,0 +1,11 @@
+flowchart LR
+  U[User] --> B[GET /me/balance]
+  B --> S[Session Check]
+  S --> Q2[secure_exchange BALANCE_REQUEST]
+  Q2 -->|key ok| READ[Read Account via ORM] --> DB[(SQLite)]
+  READ --> ENC[secure_exchange BALANCE_REPLY]
+  ENC --> RESP[200 + Balance]
+  Q2 -->|key short| PW[Policy: warn/soft-block]
+  PW --> RESP_WARN[Warn/Logout]
+  RESP --> U
+  RESP_WARN --> U

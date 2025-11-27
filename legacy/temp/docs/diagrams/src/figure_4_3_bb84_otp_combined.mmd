@@ -1,0 +1,50 @@
+%% Fig. 4.3: Combined Working of BB84 and OTP
+%% Minimalist Mermaid diagram for academic report use
+flowchart TB
+  %% Title (visual node)
+  T["Combined Working of BB84 and OTP"]:::title
+
+  %% Alice side
+  subgraph A["Alice (Sender)"]
+    direction TB
+    A1["BB84 QKD – Generate Secret Key"]:::process
+    A2["OTP Encryption"]:::process
+    A1 --> A2
+    A2n["Encrypt plaintext using shared key."]:::note
+    A2 -.-> A2n
+  end
+
+  %% Bob side
+  subgraph B["Bob (Receiver)"]
+    direction TB
+    B1["BB84 QKD – Verify Shared Key"]:::process
+    B2["OTP Decryption"]:::process
+    B1 --> B2
+    B2n["Decrypt ciphertext using shared key."]:::note
+    B2 -.-> B2n
+  end
+
+  %% Channels as mid nodes between Alice and Bob
+  QC["Quantum Channel"]:::channel
+  CC["Classical Channel"]:::channel
+
+  %% Top path: Quantum channel with photon transmission for key exchange
+  A1 -- |Photon transmission for key exchange| QC --> B1
+
+  %% Bottom path: Classical channel with encrypted message transmission
+  A2 -- |Encrypted message transmission| CC --> B2
+
+  %% Central note
+  N["Final Secure Communication Achieved."]:::note
+  QC -.-> N
+  CC -.-> N
+
+  %% Layout helpers to keep title centered above
+  T --- A
+  T --- B
+
+  %% Styles (soft colors, clean lines)
+  classDef title fill:#ffffff,stroke:#b0bec5,color:#37474f,stroke-width:1px;
+  classDef process fill:#ffffff,stroke:#90a4ae,color:#263238,stroke-width:1px;
+  classDef channel fill:#fff8e1,stroke:#ffb300,color:#5d4037,stroke-width:1px;
+  classDef note fill:#f3e5f5,stroke:#8e24aa,color:#4a148c,stroke-width:1px;

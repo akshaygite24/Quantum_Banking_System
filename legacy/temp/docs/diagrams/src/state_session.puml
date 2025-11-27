@@ -1,0 +1,34 @@
+@startuml
+' State Diagram - Session & Security Policy Signals
+skinparam shadowing false
+skinparam state {
+  BackgroundColor<<danger>> #ffe6e6
+  BackgroundColor<<warn>> #fff7e6
+}
+
+[*] --> LoggedOut
+
+state LoggedOut {
+}
+
+LoggedOut --> Authenticating : POST /login
+state Authenticating {
+}
+
+Authenticating --> Authenticated : Credentials OK + QKD success
+Authenticating --> LoggedOut : Credentials invalid
+Authenticating --> LoggedOut : QKD failed after retries (retry-then-block)
+
+state Authenticated {
+  state "Session Signals" as Signals {
+    [*] --> Normal
+    Normal --> Warn <<warn>> : Balance QKD failure (first)
+    Warn --> LoggedOut <<danger>> : Balance QKD failure (repeated)\n(force logout)
+    Warn --> Normal : Successful QKD (resets counter)
+    Normal --> LoggedOut <<danger>> : Transfer QKD fail after retries\n(force logout)
+  }
+}
+
+Authenticated --> LoggedOut : POST /logout or forced logout
+
+@enduml

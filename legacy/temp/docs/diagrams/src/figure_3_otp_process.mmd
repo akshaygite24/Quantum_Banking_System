@@ -1,0 +1,7 @@
+flowchart LR
+  P[Plaintext bits] --> XOR1[XOR]
+  K[Quantum Key from BB84] --> XOR1
+  XOR1 --> C[Ciphertext]
+  C --> XOR2[XOR]
+  K --> XOR2
+  XOR2 --> D[Decrypted Plaintext]

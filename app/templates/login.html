@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - Quantum-Secure Banking</title>
+  <style>
+    :root { --bg:#0f172a; --panel:#111827; --card:#1f2937; --text:#e5e7eb; --accent:#22d3ee; --accent2:#60a5fa; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: linear-gradient(160deg, var(--bg), #020617); color: var(--text); }
+    .wrap { min-height: 100vh; display:flex; align-items:center; justify-content:center; padding: 24px; }
+    .card { width: 100%; max-width: 420px; background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02)); border: 1px solid rgba(255,255,255,0.06); border-radius: 14px; padding: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.25) inset; }
+    h1 { margin: 0 0 10px; font-size: 22px; }
+    label { font-size: 13px; opacity: .9; }
+    input[type="text"], input[type="password"] { width: 100%; padding: 10px 12px; margin: 6px 0 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.12); background: #0b1220; color: var(--text); }
+    .btn { display:inline-block; width:100%; padding: 10px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.12); color: var(--text); background: linear-gradient(90deg, var(--accent), var(--accent2)); color: #041016; font-weight: 700; cursor: pointer; transition: transform .05s ease; }
+    .btn:hover { transform: translateY(-1px); }
+    .controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+    .switch { display: inline-flex; align-items: center; gap: 8px; }
+    .status { margin-top: 10px; font-size: 13px; opacity: .9; min-height: 18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Login</h1>
+      <label>User ID</label>
+      <input id="user" type="text" placeholder="alice" />
+      <label>Password</label>
+      <input id="pass" type="password" placeholder="password123" />
+      <div class="controls" style="margin-top:12px;">
+        <div class="switch">
+          <label for="eve_toggle">Simulate Eve</label>
+          <input id="eve_toggle" type="checkbox" />
+        </div>
+        <div class="switch" style="flex:1; min-width: 180px;">
+          <label for="eve_prob">Intercept prob</label>
+          <input id="eve_prob" type="range" min="0" max="1" step="0.05" value="0" style="width: 100%;" />
+          <span id="eve_prob_val" style="font-size:12px; opacity:.8;">0.00</span>
+        </div>
+        <button class="btn" id="btn_login" style="flex-basis:100%;">Login</button>
+      </div>
+      <div class="status" id="status"></div>
+    </div>
+  </div>
+  <script>
+    (function(){
+      function setStatus(t){ var el=document.getElementById('status'); if(el) el.innerText=t; }
+      var eveToggle = document.getElementById('eve_toggle');
+      var eveProb = document.getElementById('eve_prob');
+      var eveProbVal = document.getElementById('eve_prob_val');
+      function syncProbLabel(){ if(eveProbVal){ eveProbVal.textContent = Number(eveProb.value).toFixed(2); } }
+      if(eveProb){ eveProb.addEventListener('input', syncProbLabel); syncProbLabel(); }
+
+      function doLogin(){
+        var user=document.getElementById('user').value.trim();
+        var pass=document.getElementById('pass').value.trim();
+        var eve = !!(eveToggle && eveToggle.checked);
+        var prob = eve ? Number(eveProb && eveProb.value ? eveProb.value : 0) : 0;
+        fetch('/login', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({user:user, pass:pass, eve:eve, eve_prob:prob}) })
+          .then(r=>r.json())
+          .then(d=>{
+            if(d.ok){
+              window.location.href = '/';
+              return;
+            }
+            var logs = Array.isArray(d.logs) ? d.logs : [];
+            var hasSecurity = logs.some(function(line){ return typeof line === 'string' && line.indexOf('[Security]') !== -1; });
+            var credFailed = logs.some(function(line){ return typeof line === 'string' && line.indexOf("[Login] attempt") !== -1 && line.indexOf('FAILED') !== -1; });
+            if(hasSecurity){
+              setStatus('Login blocked by security check (QKD). Try lowering Eve probability or retry.');
+            } else if(credFailed) {
+              setStatus('Login failed: invalid credentials.');
+            } else {
+              setStatus('Login failed.');
+            }
+          })
+          .catch(err=> setStatus('Login error: ' + (err&&err.message?err.message:err)));
+      }
+      document.getElementById('btn_login').addEventListener('click', doLogin);
+      document.getElementById('pass').addEventListener('keydown', function(e){ if(e.key==='Enter'){ doLogin(); }});
+    })();
+  </script>
+</body>
+</html>

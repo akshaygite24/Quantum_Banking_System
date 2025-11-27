@@ -1,0 +1,123 @@
+.controls > div {
+  min-width: 220px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.app-root, body, html {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+/* Headings */
+h1, h2, h3 {
+  margin: 0 0 10px 0;
+}
+h1 { font-size: 28px; letter-spacing: .3px; }
+h3 { font-size: 18px; letter-spacing: .2px; }
+
+/* Existing input/select base */
+select, input[type="text"], input[type="password"], input[type="number"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background: #0b1220;
+  color: #e5e7eb;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 10px;
+  padding: 10px 12px;
+  width: 100%;
+}
+/* Prominent security banners */
+.banner {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  font-weight: 700;
+  letter-spacing: .2px;
+}
+.banner.warn {
+  background: rgba(234,179,8,0.18); /* amber-400/20 */
+  border-color: rgba(234,179,8,0.45);
+  color: #fde68a;
+}
+.banner.error {
+  background: rgba(248,113,113,0.18); /* red-400/20 */
+  border-color: rgba(248,113,113,0.45);
+  color: #fecaca;
+}
+
+/* Transfer row alignment */
+.controls.controls-transfer {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  align-items: end;
+}
+@media (max-width: 800px) {
+  .controls.controls-transfer {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tables */
+table { border-collapse: collapse; width: 100%; }
+tbody tr:nth-child(odd) { background: rgba(255,255,255,0.02); }
+tbody tr:hover { background: rgba(34,211,238,0.06); }
+
+/* Footer */
+.footer {
+  margin-top: 24px;
+  padding: 14px 0;
+  opacity: .75;
+  font-size: 12px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Stack each card vertically (one per row) */
+.row {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 16px !important;
+  align-items: start;
+}
+select {
+  background-image: linear-gradient(45deg, transparent 50%, #9ca3af 50%), linear-gradient(135deg, #9ca3af 50%, transparent 50%);
+  background-position: calc(100% - 18px) calc(1em + 2px), calc(100% - 13px) calc(1em + 2px);
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  padding-right: 32px;
+}
+select:focus, input:focus {
+  outline: none;
+  border-color: rgba(34,211,238,.6);
+  box-shadow: 0 0 0 3px rgba(34,211,238,.15);
+}
+.btn {
+  transition: transform .06s ease, box-shadow .1s ease;
+}
+.btn:active {
+  transform: translateY(0);
+  box-shadow: inset 0 2px 0 rgba(0,0,0,.2);
+}
+
+/* Operations block polish */
+.card--ops {
+  border: 1px solid rgba(34,211,238,.18);
+}
+.card--ops h3 {
+  margin-bottom: 6px;
+}
+.ops-top {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: end;
+}
+@media (max-width: 700px) {
+  .ops-top { grid-template-columns: 1fr; }
+  .ops-top__action { display: flex; justify-content: flex-start; }
+}

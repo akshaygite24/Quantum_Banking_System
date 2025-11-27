@@ -1,0 +1,154 @@
+
+--- balance run 01 @ 2025-10-09 14:57:21 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=246 (~49.60%), QBER=11.38%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=496, kept=257 (~51.81%), QBER=11.28%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=496, kept=233 (~46.98%), QBER=10.30%, eve_detected=False
+Round 4: qubits=64, kept=35 (~54.69%), QBER=8.57%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002041
+Ciphertext (hex): bbf492f43aa96592dd4af02d5bfdcf809f7caf7082af043ce21fa341250e96
+Decrypted: BALANCE_REQUEST:A001:1760002041
+[Balance] A001 = 8820.00
+
+--- balance run 02 @ 2025-10-09 14:57:22 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=258 (~52.02%), QBER=9.69%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002042
+Ciphertext (hex): 83b66ce8391ace825bb6ba1ef1f891ee82cd5c2778684b70bb06c133508d4b
+Decrypted: BALANCE_REQUEST:A001:1760002042
+[Balance] A001 = 8819.00
+
+--- balance run 03 @ 2025-10-09 14:57:22 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=266 (~53.63%), QBER=13.53%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=496, kept=235 (~47.38%), QBER=14.89%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=496, kept=253 (~51.01%), QBER=11.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=496, kept=272 (~54.84%), QBER=12.87%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=496, kept=251 (~50.60%), QBER=16.33%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 6: qubits=496, kept=253 (~51.01%), QBER=11.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 7: qubits=496, kept=247 (~49.80%), QBER=12.96%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 8: qubits=496, kept=258 (~52.02%), QBER=16.28%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 9: qubits=496, kept=254 (~51.21%), QBER=9.06%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002042
+Ciphertext (hex): 3a0699f632ce047477866d882af4dc6d49a94f16e8152cea4806ec67c269a3
+Decrypted: BALANCE_REQUEST:A001:1760002042
+[Balance] A001 = 8818.00
+
+--- balance run 04 @ 2025-10-09 14:57:22 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=236 (~47.58%), QBER=13.14%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=496, kept=240 (~48.39%), QBER=12.50%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=496, kept=254 (~51.21%), QBER=9.84%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002042
+Ciphertext (hex): af5a7970687020236044dca8ae6ae749a3620440bfafc58dfca9e5714a5d41
+Decrypted: BALANCE_REQUEST:A001:1760002042
+[Balance] A001 = 8817.00
+
+--- balance run 05 @ 2025-10-09 14:57:22 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=244 (~49.19%), QBER=11.89%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=496, kept=256 (~51.61%), QBER=12.11%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=496, kept=256 (~51.61%), QBER=11.72%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=496, kept=247 (~49.80%), QBER=12.15%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=496, kept=255 (~51.41%), QBER=16.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 6: qubits=496, kept=245 (~49.40%), QBER=14.29%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 7: qubits=496, kept=244 (~49.19%), QBER=11.89%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 8: qubits=496, kept=231 (~46.57%), QBER=18.61%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 9: qubits=496, kept=266 (~53.63%), QBER=13.53%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 10: qubits=496, kept=257 (~51.81%), QBER=10.12%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002042
+Ciphertext (hex): 036398daa700c3f4cddde4c54a95b89fd5c04d9a578401b9914398323cf09e
+Decrypted: BALANCE_REQUEST:A001:1760002042
+[Balance] A001 = 8816.00
+
+--- balance run 06 @ 2025-10-09 14:57:22 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=245 (~49.40%), QBER=8.57%, eve_detected=False
+Round 2: qubits=64, kept=28 (~43.75%), QBER=10.71%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002042
+Ciphertext (hex): b162cee455f8a93e5c3279ff7d7f50333c4765ab5cfe75680895b0336e771a
+Decrypted: BALANCE_REQUEST:A001:1760002042
+[Balance] A001 = 8815.00
+
+--- balance run 07 @ 2025-10-09 14:57:23 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=247 (~49.80%), QBER=14.57%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=496, kept=262 (~52.82%), QBER=14.50%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=496, kept=242 (~48.79%), QBER=15.29%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=496, kept=249 (~50.20%), QBER=8.84%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002043
+Ciphertext (hex): c8eb9307251c9ab962e1aed8f646cc28fa432897ff3526acc922ee624f6f4d
+Decrypted: BALANCE_REQUEST:A001:1760002043
+[Balance] A001 = 8814.00
+
+--- balance run 08 @ 2025-10-09 14:57:23 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=279 (~56.25%), QBER=11.83%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=496, kept=241 (~48.59%), QBER=12.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=496, kept=228 (~45.97%), QBER=12.72%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=496, kept=254 (~51.21%), QBER=12.60%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=496, kept=255 (~51.41%), QBER=10.59%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002043
+Ciphertext (hex): c85d917b744a5e158b823946162753ea0665ec376e170b70c53133ae3c3331
+Decrypted: BALANCE_REQUEST:A001:1760002043
+[Balance] A001 = 8813.00
+
+--- balance run 09 @ 2025-10-09 14:57:23 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=251 (~50.60%), QBER=8.76%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002043
+Ciphertext (hex): 2f236c8a7b191942e508736e7b41ce0406a77dc2732b5be8ed0ce2b4bbe1a1
+Decrypted: BALANCE_REQUEST:A001:1760002043
+[Balance] A001 = 8812.00
+
+--- balance run 10 @ 2025-10-09 14:57:23 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=258 (~52.02%), QBER=13.18%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=496, kept=240 (~48.39%), QBER=16.25%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=496, kept=246 (~49.60%), QBER=12.20%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=496, kept=250 (~50.40%), QBER=9.60%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002043
+Ciphertext (hex): 1c4241dcca96ea0d31024e0a21bcd69999e9ba32eab05cc590f8c1c5bd1c17
+Decrypted: BALANCE_REQUEST:A001:1760002043
+[Balance] A001 = 8811.00

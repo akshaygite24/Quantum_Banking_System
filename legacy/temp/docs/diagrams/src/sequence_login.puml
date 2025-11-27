@@ -1,0 +1,36 @@
+@startuml
+' Sequence Diagram - Login Flow with QKD retry-then-block
+actor User as U
+participant "Browser/UI" as UI
+participant "Flask Routes" as R
+participant "CryptoService" as CS
+participant "DB (SQLAlchemy)" as DB
+
+U -> UI: Enter username/password
+UI -> R: POST /login {user, pass, eve, eve_prob}
+R -> DB: Query User by username
+DB --> R: User or None
+alt credentials OK
+  R -> CS: secure_exchange("LOGIN:<user>:<ts>", eve, eve_prob)
+  CS --> R: cipher_hex, key_bits, logs
+  alt cipher_hex == '' (fail)
+    loop up to 2 retries
+      R -> CS: secure_exchange(...)
+      CS --> R: cipher_hex, key_bits, logs
+    end
+    alt still ''
+      R -> R: set_current_user(None)
+      R --> UI: { ok:false, logs:[..."blocked due to failed key establishment"...] }
+    else success
+      R -> R: set_current_user(user.id)
+      R --> UI: { ok:true, logs }
+    end
+  else success
+    R -> R: set_current_user(user.id)
+    R --> UI: { ok:true, logs }
+  end
+else credentials invalid
+  R -> R: set_current_user(None)
+  R --> UI: { ok:false, logs }
+end
+@enduml

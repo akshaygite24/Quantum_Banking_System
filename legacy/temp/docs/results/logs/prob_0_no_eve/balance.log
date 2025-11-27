@@ -1,0 +1,93 @@
+
+--- balance run 01 @ 2025-10-09 14:56:41 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=249 (~50.20%), QBER=0.00%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002001
+Ciphertext (hex): 208b6f9b48cf918265f425e88469f9f3ae6a9bf6b7b2254f343f54951ba076
+Decrypted: BALANCE_REQUEST:A001:1760002001
+[Balance] A001 = 8840.00
+
+--- balance run 02 @ 2025-10-09 14:56:42 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=226 (~45.56%), QBER=0.00%, eve_detected=False
+Round 2: qubits=64, kept=26 (~40.62%), QBER=0.00%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002002
+Ciphertext (hex): 096cee853e2f6b2bffb7a7e5835c210e04e896f33ab264d27e47d86cf87d21
+Decrypted: BALANCE_REQUEST:A001:1760002002
+[Balance] A001 = 8839.00
+
+--- balance run 03 @ 2025-10-09 14:56:42 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=253 (~51.01%), QBER=0.00%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002002
+Ciphertext (hex): 70f6c56bf06ea382b9487809b98f0e23705031ebed58a6872c1185462cb160
+Decrypted: BALANCE_REQUEST:A001:1760002002
+[Balance] A001 = 8838.00
+
+--- balance run 04 @ 2025-10-09 14:56:42 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=267 (~53.83%), QBER=0.00%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002002
+Ciphertext (hex): 32401d9363e72d9039fd58541e0e1961f787fdff81e2320903e38ff130baa5
+Decrypted: BALANCE_REQUEST:A001:1760002002
+[Balance] A001 = 8837.00
+
+--- balance run 05 @ 2025-10-09 14:56:42 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=244 (~49.19%), QBER=0.00%, eve_detected=False
+Round 2: qubits=64, kept=35 (~54.69%), QBER=0.00%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002002
+Ciphertext (hex): 4ccf6e60f04a202808c81cf54bc2fcf03ef750f2297a3d94de8e3fcc05b854
+Decrypted: BALANCE_REQUEST:A001:1760002002
+[Balance] A001 = 8836.00
+
+--- balance run 06 @ 2025-10-09 14:56:42 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=255 (~51.41%), QBER=0.00%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002002
+Ciphertext (hex): f7b2d5c449f83dc63b230e917aaa1012fb78b6ca25447b12e87a3d2776402d
+Decrypted: BALANCE_REQUEST:A001:1760002002
+[Balance] A001 = 8835.00
+
+--- balance run 07 @ 2025-10-09 14:56:42 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=248 (~50.00%), QBER=0.00%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002002
+Ciphertext (hex): 96ea803d108325f46470ab6c300bb6277a0ed38f75f75ca15784f0dcf49a12
+Decrypted: BALANCE_REQUEST:A001:1760002002
+[Balance] A001 = 8834.00
+
+--- balance run 08 @ 2025-10-09 14:56:43 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=241 (~48.59%), QBER=0.00%, eve_detected=False
+Round 2: qubits=64, kept=27 (~42.19%), QBER=0.00%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002003
+Ciphertext (hex): a0fa73eb926f5ba6455327d35e990b7de4de83442cf34cc8afadbe49b30868
+Decrypted: BALANCE_REQUEST:A001:1760002003
+[Balance] A001 = 8833.00
+
+--- balance run 09 @ 2025-10-09 14:56:43 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=250 (~50.40%), QBER=0.00%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002003
+Ciphertext (hex): 26280f904c13563d35556127c17dd8e86d3fd9ee2184aef6241364ec6153f9
+Decrypted: BALANCE_REQUEST:A001:1760002003
+[Balance] A001 = 8832.00
+
+--- balance run 10 @ 2025-10-09 14:56:43 ---
+[Balance Secure Exchange]
+Gathering key bits for 248 bits of plaintext...
+Round 1: qubits=496, kept=254 (~51.21%), QBER=0.00%, eve_detected=False
+Plaintext: BALANCE_REQUEST:A001:1760002003
+Ciphertext (hex): d98968e4d407e7e7b9648ee4880fbb900deb7e029878c90f592fb099fca9da
+Decrypted: BALANCE_REQUEST:A001:1760002003
+[Balance] A001 = 8831.00

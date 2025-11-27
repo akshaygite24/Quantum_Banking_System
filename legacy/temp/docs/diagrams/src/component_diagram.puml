@@ -1,0 +1,42 @@
+@startuml
+' Component Diagram - Quantum Banking System
+skinparam componentStyle rectangle
+skinparam shadowing false
+
+package "Client" {
+  [Browser UI]
+}
+
+package "Server (Flask)" {
+  [Routes / Blueprint] as Routes
+  [Models (SQLAlchemy)] as Models
+  [CryptoService (BB84+OTP)] as Crypto
+  [App Factory (__init__.py)] as AppFactory
+}
+
+package "Infrastructure" {
+  database "SQLite DB (bank.db)" as DB
+}
+
+AppFactory --> Routes : register blueprint
+Routes --> Models : CRUD via SQLAlchemy
+Routes --> Crypto : secure_exchange(message, eve, prob)
+Models --> DB : ORM persistence
+
+[Browser UI] --> Routes : HTTP (GET/POST)
+
+note right of Crypto
+  Implemented in `app/services/crypto.py`.
+  Simulates BB84 key exchange and OTP encryption
+  to produce ciphertext and security logs.
+end note
+
+note bottom of Routes
+  Endpoints:
+  - GET /, GET /login, POST /logout
+  - POST /login, POST /balance, POST /transfer
+  - GET /me, GET /me/accounts, GET /me/payees, GET /me/transactions
+  - POST /dev/topup (demo)
+end note
+
+@enduml

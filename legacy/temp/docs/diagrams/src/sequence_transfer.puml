@@ -1,0 +1,42 @@
+@startuml
+' Sequence Diagram - Transfer Flow with retry-then-strict
+actor User as U
+participant "Browser/UI" as UI
+participant "Flask Routes" as R
+participant "CryptoService" as CS
+participant "DB (SQLAlchemy)" as DB
+
+U -> UI: Fill transfer form (from_acc, to_acc, amount)
+UI -> R: POST /transfer {from_acc, to_acc, amount, eve, eve_prob}
+R -> R: get_current_user()
+alt not logged in
+  R --> UI: { ok:false, status:"Not logged in" }
+else logged in
+  R -> DB: Validate accounts and balances
+  DB --> R: a_from, a_to
+  alt insufficient funds or invalid account
+    R --> UI: { ok:false, status:"Invalid account / Insufficient funds" }
+  else valid
+    R -> CS: secure_exchange("TRANSFER:<from->to>:<amt>:<ts>", eve, eve_prob)
+    CS --> R: cipher_hex, key_bits, logs
+    alt cipher_hex == ''
+      loop up to 2 retries
+        R -> CS: secure_exchange(...)
+        CS --> R: cipher_hex, key_bits, logs
+      end
+      alt still ''
+        R -> R: set_current_user(None)
+        R --> UI: { ok:false, status:"Security check failed. Forced logout.", force_logout:true }
+      else success
+        R -> DB: debit/credit + insert Transaction
+        DB --> R: committed
+        R --> UI: { ok:true, status:"Transfer successful" }
+      end
+    else success
+      R -> DB: debit/credit + insert Transaction
+      DB --> R: committed
+      R --> UI: { ok:true, status:"Transfer successful" }
+    end
+  end
+end
+@enduml

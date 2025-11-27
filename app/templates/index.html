@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quantum-Secure Banking (BB84 + OTP)</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+  <style>
+    :root { --bg:#0f172a; --panel:#111827; --card:#1f2937; --text:#e5e7eb; --accent:#22d3ee; --accent2:#60a5fa; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: linear-gradient(160deg, var(--bg), #020617); color: var(--text); }
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 700px) { .row { grid-template-columns: 1fr; } }
+    .app-shell { display: grid; grid-template-columns: 260px 1fr; min-height: 100vh; }
+    @media (max-width: 900px) { .app-shell { grid-template-columns: 1fr; } }
+    .sidebar { padding: 24px; border-right: 1px solid rgba(255,255,255,0.06); background: rgba(2,6,23,.35); backdrop-filter: blur(8px); position: sticky; top:0; height: 100vh; overflow:auto; }
+    @media (max-width: 900px) { .sidebar { position: static; height: auto; } }
+    .main { padding: 24px; }
+    h1 { margin: 0; font-weight: 800; font-size: 28px; letter-spacing: .3px; }
+    .brand { font-weight: 800; font-size: 16px; letter-spacing: .2px; opacity: .9; }
+    .sidebar .meta { margin-top: 12px; font-size: 12px; opacity: .85; }
+    .sidebar .badges { margin-top: 10px; display:flex; gap:8px; flex-wrap:wrap; }
+    .topbar { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top: 16px; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)); border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 18px; box-shadow: 0 12px 35px rgba(0,0,0,0.28) inset, 0 8px 24px rgba(2,6,23,0.45); }
+    label { font-size: 13px; opacity: .9; }
+    input[type="text"], input[type="password"], input[type="number"] { width: 100%; padding: 10px 12px; margin: 6px 0 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.12); background: #0b1220; color: var(--text); }
+    .btn { display:inline-block; padding: 12px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.12); color: #041016; background: linear-gradient(90deg, var(--accent), var(--accent2)); font-weight: 800; letter-spacing: .2px; cursor: pointer; transition: transform .08s ease, box-shadow .15s ease; box-shadow: 0 6px 16px rgba(34,211,238,.2); }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 22px rgba(34,211,238,.3); }
+    .switch { display: inline-flex; align-items: center; gap: 8px; }
+    .log { white-space: pre-wrap; background: #0b1220; min-height: 240px; max-height: 40vh; padding: 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.12); overflow-y: auto; overflow-x: hidden; }
+    .badge { display:inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; background: rgba(34,211,238,.15); border: 1px solid rgba(34,211,238,.45); color: #a5f3fc; }
+    /* Toast (inline so it overrides quickly) */
+    .toast { position: fixed; top: 18px; right: 18px; z-index: 50; display: none; padding: 10px 14px; border-radius: 10px; border: 1px solid rgba(34,211,238,.35); background: rgba(2,6,23,.8); color: #a5f3fc; box-shadow: 0 6px 16px rgba(0,0,0,.35); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Quantum-Secure Banking (BB84 + OTP)</h1>
+      <div class="subtitle" style="opacity:.85; margin-top:4px; font-size:14px;">Demo app showcasing policy-driven controls using simulated BB84 key exchange and OTP logs.</div>
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+        <div>
+          <div class="status" id="status">Ready. Users: alice/password123, bob/qbank!2025. Accounts: A001,A002 (alice), B001 (bob)</div>
+          <div style="margin-top:6px; display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <span class="badge" id="hdr_user">Welcome, —</span>
+            <span class="badge" id="hdr_policy">Policy: —</span>
+          </div>
+        </div>
+        <button class="btn" id="btn_logout" title="Log out of your session" style="padding:8px 12px;">Logout</button>
+      </div>
+      <div id="security_banner" class="banner" style="display:none;"></div>
+      <div id="toast" class="toast"></div>
+    </div>
+  </header>
+  <div class="container">
+    <div class="row">
+      <div class="card card--ops">
+        <h3>Operations</h3>
+        <div class="ops-top">
+          <div>
+            <label>Account</label>
+            <select id="acc_select"></select>
+          </div>
+          <div class="ops-top__action">
+            <button class="btn" id="btn_balance">Check Balance</button>
+          </div>
+        </div>
+        <hr style="border-color: rgba(255,255,255,0.1); margin:14px 0;" />
+        <div class="controls controls-transfer">
+          <div style="flex:1;">
+            <label>From</label>
+            <select id="from_acc_select"></select>
+          </div>
+          <div style="flex:1;">
+            <label>To</label>
+            <input id="to_acc" type="text" placeholder="B001" />
+            <div style="margin-top:6px;">
+              <label style="font-size:12px; opacity:.85;">Payee (optional)</label>
+              <select id="to_payee_select"></select>
+            </div>
+            <div class="status" style="margin-top:6px; font-size:12px; opacity:.8;">Tip: choose a Payee or enter an account number manually.</div>
+          </div>
+          <div style="flex:1;">
+            <label>Amount</label>
+            <input id="amount" type="number" step="0.01" placeholder="100.00" />
+          </div>
+        </div>
+        <button class="btn" id="btn_transfer">Transfer Money</button>
+      </div>
+      <div class="card">
+        <h3 style="display:flex;align-items:center;justify-content:space-between;">
+          <span>Logs</span>
+          <button class="btn" id="btn_copy_logs" style="padding:8px 12px;">Copy Logs</button>
+        </h3>
+        <div class="log" id="log"></div>
+      </div>
+    </div>
+
+    <div class="row" style="margin-top:16px;">
+      <div class="card">
+        <h3>Recent Transactions</h3>
+        <div style="overflow:auto;">
+          <table style="width:100%; border-collapse: collapse;">
+            <thead>
+              <tr>
+                <th style="text-align:left; padding:8px; border-bottom:1px solid rgba(255,255,255,0.12);">Date/Time</th>
+                <th style="text-align:left; padding:8px; border-bottom:1px solid rgba(255,255,255,0.12);">From</th>
+                <th style="text-align:left; padding:8px; border-bottom:1px solid rgba(255,255,255,0.12);">To</th>
+                <th style="text-align:right; padding:8px; border-bottom:1px solid rgba(255,255,255,0.12);">Amount</th>
+              </tr>
+            </thead>
+            <tbody id="txn_body"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Security Simulation</h3>
+        <div class="status" style="margin-bottom:8px;">BB84 key exchange + OTP is simulated. Increasing "Simulate Eve" and intercept probability raises QKD failure likelihood affecting operations per policy.</div>
+        <div class="controls" style="margin:4px 0 10px;">
+          <label class="switch"><input id="eve" type="checkbox" /> Simulate Eve</label>
+          <label>Intercept p: <span id="eve_val">0.20</span></label>
+          <input id="eve_prob" type="range" min="0" max="1" step="0.01" value="0.20" oninput="document.getElementById('eve_val').innerText=this.value" />
+      </div>
+    </div>
+
+  </div>
+  <script src="/app.js?v=2"></script>
+  </body>
+  </html>

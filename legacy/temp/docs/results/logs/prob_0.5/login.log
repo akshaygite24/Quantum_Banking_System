@@ -1,0 +1,165 @@
+
+--- login run 01 @ 2025-10-09 14:57:21 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=168 (~47.73%), QBER=15.48%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=186 (~52.84%), QBER=14.52%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=176 (~50.00%), QBER=10.80%, eve_detected=False
+Plaintext: LOGIN:alice:1760002041
+Ciphertext (hex): e8a9d3630266391415b00a0a70649c32b7b7b6940c13
+Decrypted: LOGIN:alice:1760002041
+
+--- login run 02 @ 2025-10-09 14:57:22 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=159 (~45.17%), QBER=11.95%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=171 (~48.58%), QBER=12.87%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=183 (~51.99%), QBER=10.93%, eve_detected=False
+Plaintext: LOGIN:alice:1760002042
+Ciphertext (hex): 7c19855e8e381ef6a05331aaca6d891e4f0e35368b63
+Decrypted: LOGIN:alice:1760002042
+
+--- login run 03 @ 2025-10-09 14:57:22 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=183 (~51.99%), QBER=16.94%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=191 (~54.26%), QBER=16.75%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=155 (~44.03%), QBER=10.32%, eve_detected=False
+Round 4: qubits=64, kept=33 (~51.56%), QBER=15.15%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=64, kept=32 (~50.00%), QBER=12.50%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 6: qubits=64, kept=33 (~51.56%), QBER=3.03%, eve_detected=False
+Plaintext: LOGIN:alice:1760002042
+Ciphertext (hex): f98ebffef007ab7daaa4296069d21dd98905c1538e61
+Decrypted: LOGIN:alice:1760002042
+
+--- login run 04 @ 2025-10-09 14:57:22 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=162 (~46.02%), QBER=13.58%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=197 (~55.97%), QBER=9.64%, eve_detected=False
+Plaintext: LOGIN:alice:1760002042
+Ciphertext (hex): 95ede74533f77420896d3e6f5d47656c2c2018c5a2a3
+Decrypted: LOGIN:alice:1760002042
+
+--- login run 05 @ 2025-10-09 14:57:22 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=182 (~51.70%), QBER=14.84%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=172 (~48.86%), QBER=11.05%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=160 (~45.45%), QBER=18.12%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=352, kept=199 (~56.53%), QBER=10.55%, eve_detected=False
+Plaintext: LOGIN:alice:1760002042
+Ciphertext (hex): 9012a684657e0dd873a33ccf0129475a6f179587c0f8
+Decrypted: LOGIN:alice:1760002042
+
+--- login run 06 @ 2025-10-09 14:57:22 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=167 (~47.44%), QBER=19.76%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=156 (~44.32%), QBER=13.46%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=177 (~50.28%), QBER=13.56%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=352, kept=175 (~49.72%), QBER=20.00%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=352, kept=174 (~49.43%), QBER=16.67%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 6: qubits=352, kept=165 (~46.88%), QBER=8.48%, eve_detected=False
+Round 7: qubits=64, kept=30 (~46.88%), QBER=26.67%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 8: qubits=64, kept=30 (~46.88%), QBER=6.67%, eve_detected=False
+Plaintext: LOGIN:alice:1760002042
+Ciphertext (hex): 58f890827280fd327860e4297fa622088916274a9f68
+Decrypted: LOGIN:alice:1760002042
+
+--- login run 07 @ 2025-10-09 14:57:23 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=172 (~48.86%), QBER=11.05%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=187 (~53.12%), QBER=11.23%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=168 (~47.73%), QBER=11.31%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=352, kept=175 (~49.72%), QBER=14.29%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=352, kept=178 (~50.57%), QBER=10.11%, eve_detected=False
+Plaintext: LOGIN:alice:1760002042
+Ciphertext (hex): 8c02ab0c8d8b4408d8f64c46f7340dc9d2cbe94a3d3d
+Decrypted: LOGIN:alice:1760002042
+
+--- login run 08 @ 2025-10-09 14:57:23 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=189 (~53.69%), QBER=12.70%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=174 (~49.43%), QBER=12.64%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=169 (~48.01%), QBER=8.28%, eve_detected=False
+Round 4: qubits=64, kept=28 (~43.75%), QBER=14.29%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=64, kept=32 (~50.00%), QBER=12.50%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 6: qubits=64, kept=32 (~50.00%), QBER=15.62%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 7: qubits=64, kept=41 (~64.06%), QBER=9.76%, eve_detected=False
+Plaintext: LOGIN:alice:1760002043
+Ciphertext (hex): df0c55554dafcb0e3309c8b3c9115f60730a98401b21
+Decrypted: LOGIN:alice:1760002043
+
+--- login run 09 @ 2025-10-09 14:57:23 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=177 (~50.28%), QBER=11.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=167 (~47.44%), QBER=13.17%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=189 (~53.69%), QBER=11.11%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=352, kept=165 (~46.88%), QBER=21.21%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=352, kept=160 (~45.45%), QBER=10.00%, eve_detected=False
+Round 6: qubits=64, kept=36 (~56.25%), QBER=25.00%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 7: qubits=64, kept=36 (~56.25%), QBER=16.67%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 8: qubits=64, kept=33 (~51.56%), QBER=27.27%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 9: qubits=64, kept=31 (~48.44%), QBER=6.45%, eve_detected=False
+Plaintext: LOGIN:alice:1760002043
+Ciphertext (hex): d359310a53b22bea5cf6efcc1df030f5b95b4117a7db
+Decrypted: LOGIN:alice:1760002043
+
+--- login run 10 @ 2025-10-09 14:57:23 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=187 (~53.12%), QBER=14.44%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=166 (~47.16%), QBER=10.24%, eve_detected=False
+Round 3: qubits=64, kept=39 (~60.94%), QBER=5.13%, eve_detected=False
+Plaintext: LOGIN:alice:1760002043
+Ciphertext (hex): 703ead12de99ddfd81a880cbaa9eaaad8200e4b663e1
+Decrypted: LOGIN:alice:1760002043

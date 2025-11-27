@@ -1,0 +1,97 @@
+
+--- transfer run 01 @ 2025-10-09 14:57:12 ---
+[Transfer Secure Exchange]
+Gathering key bits for 280 bits of plaintext...
+Round 1: qubits=560, kept=293 (~52.32%), QBER=4.10%, eve_detected=False
+Plaintext: TRANSFER:A001->B001:1.00:1760002032
+Ciphertext (hex): 588738e2cc06e320bd5ccfacfedf875c7a7d21c89748d09233153ea501c373ce055b11
+Decrypted: TRANSFER:A001->B001:1.00:1760002032
+[Transfer] Transfer successful (A001 -> B001: 1.00)
+
+--- transfer run 02 @ 2025-10-09 14:57:12 ---
+[Transfer Secure Exchange]
+Gathering key bits for 280 bits of plaintext...
+Round 1: qubits=560, kept=277 (~49.46%), QBER=3.25%, eve_detected=False
+Round 2: qubits=64, kept=28 (~43.75%), QBER=0.00%, eve_detected=False
+Plaintext: TRANSFER:A001->B001:1.00:1760002032
+Ciphertext (hex): 85d28190f650a38c89c9b808ba637396c79f1a28e767c59d18f2036d632b554ee30855
+Decrypted: TRANSFER:A001->B001:1.00:1760002032
+[Transfer] Transfer successful (A001 -> B001: 1.00)
+
+--- transfer run 03 @ 2025-10-09 14:57:12 ---
+[Transfer Secure Exchange]
+Gathering key bits for 280 bits of plaintext...
+Round 1: qubits=560, kept=273 (~48.75%), QBER=5.13%, eve_detected=False
+Round 2: qubits=64, kept=38 (~59.38%), QBER=2.63%, eve_detected=False
+Plaintext: TRANSFER:A001->B001:1.00:1760002032
+Ciphertext (hex): b6c76ab1ed720db41cdc9d85fbae989a9f3e733957c18ca103b4be1dc053976ef9c33d
+Decrypted: TRANSFER:A001->B001:1.00:1760002032
+[Transfer] Transfer successful (A001 -> B001: 1.00)
+
+--- transfer run 04 @ 2025-10-09 14:57:13 ---
+[Transfer Secure Exchange]
+Gathering key bits for 280 bits of plaintext...
+Round 1: qubits=560, kept=284 (~50.71%), QBER=2.46%, eve_detected=False
+Plaintext: TRANSFER:A001->B001:1.00:1760002033
+Ciphertext (hex): f63f59d7f4cfa221406e1052adad3e4929f97ce7028a96bee34ac09d861ef3164d8378
+Decrypted: TRANSFER:A001->B001:1.00:1760002033
+[Transfer] Transfer successful (A001 -> B001: 1.00)
+
+--- transfer run 05 @ 2025-10-09 14:57:13 ---
+[Transfer Secure Exchange]
+Gathering key bits for 280 bits of plaintext...
+Round 1: qubits=560, kept=262 (~46.79%), QBER=3.44%, eve_detected=False
+Round 2: qubits=64, kept=40 (~62.50%), QBER=12.50%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=64, kept=35 (~54.69%), QBER=5.71%, eve_detected=False
+Plaintext: TRANSFER:A001->B001:1.00:1760002033
+Ciphertext (hex): a6e65399bdd84ce724a0a00fd9b394143bb2c56b20f6c22753bed54147dbdb7c987feb
+Decrypted: TRANSFER:A001->B001:1.00:1760002033
+[Transfer] Transfer successful (A001 -> B001: 1.00)
+
+--- transfer run 06 @ 2025-10-09 14:57:13 ---
+[Transfer Secure Exchange]
+Gathering key bits for 280 bits of plaintext...
+Round 1: qubits=560, kept=283 (~50.54%), QBER=3.18%, eve_detected=False
+Plaintext: TRANSFER:A001->B001:1.00:1760002033
+Ciphertext (hex): c7e36cdc30d59b3f755a5827dc356fab0c200b788184310faf1688e7eeeb6e897f355a
+Decrypted: TRANSFER:A001->B001:1.00:1760002033
+[Transfer] Transfer successful (A001 -> B001: 1.00)
+
+--- transfer run 07 @ 2025-10-09 14:57:13 ---
+[Transfer Secure Exchange]
+Gathering key bits for 280 bits of plaintext...
+Round 1: qubits=560, kept=263 (~46.96%), QBER=2.28%, eve_detected=False
+Round 2: qubits=64, kept=28 (~43.75%), QBER=0.00%, eve_detected=False
+Plaintext: TRANSFER:A001->B001:1.00:1760002033
+Ciphertext (hex): d7ee90d24fcc150743f7fcce04bcab1f99934865e18d3d8a048cdb61faca8abb9cac2d
+Decrypted: TRANSFER:A001->B001:1.00:1760002033
+[Transfer] Transfer successful (A001 -> B001: 1.00)
+
+--- transfer run 08 @ 2025-10-09 14:57:13 ---
+[Transfer Secure Exchange]
+Gathering key bits for 280 bits of plaintext...
+Round 1: qubits=560, kept=279 (~49.82%), QBER=3.23%, eve_detected=False
+Round 2: qubits=64, kept=30 (~46.88%), QBER=10.00%, eve_detected=False
+Plaintext: TRANSFER:A001->B001:1.00:1760002033
+Ciphertext (hex): d5fabb54d82c11578568349f7bc1c99925a5bce8bede41958ff023b45a463cad5fd50b
+Decrypted: TRANSFER:A001->B001:1.00:1760002033
+[Transfer] Transfer successful (A001 -> B001: 1.00)
+
+--- transfer run 09 @ 2025-10-09 14:57:13 ---
+[Transfer Secure Exchange]
+Gathering key bits for 280 bits of plaintext...
+Round 1: qubits=560, kept=291 (~51.96%), QBER=3.44%, eve_detected=False
+Plaintext: TRANSFER:A001->B001:1.00:1760002033
+Ciphertext (hex): 4c810d04a9509c85d8c7a412f36ff0482ad545bc8fcf1ae824e151b90a680cc41bd973
+Decrypted: TRANSFER:A001->B001:1.00:1760002033
+[Transfer] Transfer successful (A001 -> B001: 1.00)
+
+--- transfer run 10 @ 2025-10-09 14:57:14 ---
+[Transfer Secure Exchange]
+Gathering key bits for 280 bits of plaintext...
+Round 1: qubits=560, kept=280 (~50.00%), QBER=5.36%, eve_detected=False
+Plaintext: TRANSFER:A001->B001:1.00:1760002034
+Ciphertext (hex): c60492de2d324309ff3e2d859e6f7337e6989a9b07fb1f21faa3390a0b00c165d10153
+Decrypted: TRANSFER:A001->B001:1.00:1760002034
+[Transfer] Transfer successful (A001 -> B001: 1.00)

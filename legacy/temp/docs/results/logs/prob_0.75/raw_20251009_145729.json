@@ -1,0 +1,15 @@
+[
+  {
+    "operation": "login",
+    "run_index": 1,
+    "qubits_generated": 52800,
+    "sifted_bits": 26359,
+    "qber_weighted": 0.18619685496414876,
+    "rounds": 150,
+    "otp_success": false,
+    "policy_action": "[Security] Login blocked due to failed key establishment (QKD).",
+    "ok": false,
+    "retries": 2,
+    "notes": "baseline login failed"
+  }
+]

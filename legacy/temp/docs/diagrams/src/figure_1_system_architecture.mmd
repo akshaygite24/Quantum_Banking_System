@@ -1,0 +1,16 @@
+flowchart LR
+  U[User] --> L[Login Client]
+
+  subgraph BB84_QKD_Channel
+    A[Alice Client QKD]
+    B[Bob Bank QKD]
+    A -- Photons (random states) --> B
+    A <-- Basis reconciliation --> B
+    A <-- Sifting / EC / PA --> B
+  end
+
+  L --> A
+  B --> S[Bank Server]
+
+  L -- OTP encrypt request --> S
+  S --> R[Response]

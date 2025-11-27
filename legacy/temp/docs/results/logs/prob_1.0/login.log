@@ -1,0 +1,316 @@
+
+--- login run 01 @ 2025-10-09 14:57:39 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=170 (~48.30%), QBER=20.00%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=182 (~51.70%), QBER=25.82%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=172 (~48.86%), QBER=22.09%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=352, kept=182 (~51.70%), QBER=26.37%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=352, kept=175 (~49.72%), QBER=24.57%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 6: qubits=352, kept=180 (~51.14%), QBER=22.78%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 7: qubits=352, kept=175 (~49.72%), QBER=24.00%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 8: qubits=352, kept=168 (~47.73%), QBER=25.00%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 9: qubits=352, kept=163 (~46.31%), QBER=29.45%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 10: qubits=352, kept=164 (~46.59%), QBER=28.05%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 11: qubits=352, kept=187 (~53.12%), QBER=23.53%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 12: qubits=352, kept=170 (~48.30%), QBER=22.94%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 13: qubits=352, kept=168 (~47.73%), QBER=29.17%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 14: qubits=352, kept=177 (~50.28%), QBER=22.60%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 15: qubits=352, kept=186 (~52.84%), QBER=25.27%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 16: qubits=352, kept=165 (~46.88%), QBER=24.85%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 17: qubits=352, kept=177 (~50.28%), QBER=28.81%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 18: qubits=352, kept=186 (~52.84%), QBER=31.72%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 19: qubits=352, kept=184 (~52.27%), QBER=26.63%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 20: qubits=352, kept=171 (~48.58%), QBER=25.15%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 21: qubits=352, kept=177 (~50.28%), QBER=25.99%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 22: qubits=352, kept=177 (~50.28%), QBER=25.99%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 23: qubits=352, kept=173 (~49.15%), QBER=26.59%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 24: qubits=352, kept=181 (~51.42%), QBER=23.20%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 25: qubits=352, kept=173 (~49.15%), QBER=26.59%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 26: qubits=352, kept=180 (~51.14%), QBER=22.22%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 27: qubits=352, kept=168 (~47.73%), QBER=22.62%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 28: qubits=352, kept=170 (~48.30%), QBER=23.53%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 29: qubits=352, kept=159 (~45.17%), QBER=25.16%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 30: qubits=352, kept=183 (~51.99%), QBER=22.40%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 31: qubits=352, kept=172 (~48.86%), QBER=25.58%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 32: qubits=352, kept=151 (~42.90%), QBER=23.84%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 33: qubits=352, kept=170 (~48.30%), QBER=27.65%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 34: qubits=352, kept=170 (~48.30%), QBER=25.29%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 35: qubits=352, kept=177 (~50.28%), QBER=32.20%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 36: qubits=352, kept=175 (~49.72%), QBER=34.29%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 37: qubits=352, kept=195 (~55.40%), QBER=25.64%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 38: qubits=352, kept=164 (~46.59%), QBER=20.12%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 39: qubits=352, kept=186 (~52.84%), QBER=30.11%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 40: qubits=352, kept=169 (~48.01%), QBER=21.89%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 41: qubits=352, kept=178 (~50.57%), QBER=22.47%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 42: qubits=352, kept=166 (~47.16%), QBER=27.71%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 43: qubits=352, kept=175 (~49.72%), QBER=26.29%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 44: qubits=352, kept=195 (~55.40%), QBER=28.21%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 45: qubits=352, kept=186 (~52.84%), QBER=26.34%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 46: qubits=352, kept=193 (~54.83%), QBER=33.68%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 47: qubits=352, kept=153 (~43.47%), QBER=20.26%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 48: qubits=352, kept=172 (~48.86%), QBER=27.33%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 49: qubits=352, kept=171 (~48.58%), QBER=23.39%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 50: qubits=352, kept=162 (~46.02%), QBER=16.67%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Failed to gather enough key bits within max rounds. Using whatever collected, may cause encryption failure.
+Encryption error: Not enough key bits: need 176, have 0
+[Login Secure Exchange Retry 1]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=169 (~48.01%), QBER=27.81%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=173 (~49.15%), QBER=26.59%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=180 (~51.14%), QBER=25.56%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=352, kept=164 (~46.59%), QBER=20.12%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=352, kept=184 (~52.27%), QBER=26.63%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 6: qubits=352, kept=157 (~44.60%), QBER=27.39%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 7: qubits=352, kept=179 (~50.85%), QBER=24.02%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 8: qubits=352, kept=181 (~51.42%), QBER=31.49%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 9: qubits=352, kept=175 (~49.72%), QBER=21.71%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 10: qubits=352, kept=167 (~47.44%), QBER=22.75%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 11: qubits=352, kept=171 (~48.58%), QBER=23.98%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 12: qubits=352, kept=168 (~47.73%), QBER=25.00%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 13: qubits=352, kept=181 (~51.42%), QBER=27.62%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 14: qubits=352, kept=176 (~50.00%), QBER=22.73%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 15: qubits=352, kept=178 (~50.57%), QBER=25.28%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 16: qubits=352, kept=176 (~50.00%), QBER=23.30%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 17: qubits=352, kept=182 (~51.70%), QBER=23.63%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 18: qubits=352, kept=183 (~51.99%), QBER=21.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 19: qubits=352, kept=164 (~46.59%), QBER=35.98%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 20: qubits=352, kept=200 (~56.82%), QBER=28.00%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 21: qubits=352, kept=165 (~46.88%), QBER=28.48%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 22: qubits=352, kept=180 (~51.14%), QBER=26.67%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 23: qubits=352, kept=160 (~45.45%), QBER=21.88%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 24: qubits=352, kept=169 (~48.01%), QBER=23.08%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 25: qubits=352, kept=186 (~52.84%), QBER=24.73%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 26: qubits=352, kept=190 (~53.98%), QBER=24.21%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 27: qubits=352, kept=180 (~51.14%), QBER=28.89%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 28: qubits=352, kept=179 (~50.85%), QBER=26.82%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 29: qubits=352, kept=180 (~51.14%), QBER=20.56%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 30: qubits=352, kept=170 (~48.30%), QBER=32.94%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 31: qubits=352, kept=171 (~48.58%), QBER=25.73%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 32: qubits=352, kept=182 (~51.70%), QBER=20.33%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 33: qubits=352, kept=159 (~45.17%), QBER=31.45%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 34: qubits=352, kept=178 (~50.57%), QBER=24.72%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 35: qubits=352, kept=180 (~51.14%), QBER=20.56%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 36: qubits=352, kept=165 (~46.88%), QBER=28.48%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 37: qubits=352, kept=177 (~50.28%), QBER=25.99%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 38: qubits=352, kept=182 (~51.70%), QBER=29.12%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 39: qubits=352, kept=178 (~50.57%), QBER=23.60%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 40: qubits=352, kept=178 (~50.57%), QBER=26.40%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 41: qubits=352, kept=176 (~50.00%), QBER=25.57%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 42: qubits=352, kept=167 (~47.44%), QBER=30.54%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 43: qubits=352, kept=184 (~52.27%), QBER=26.09%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 44: qubits=352, kept=195 (~55.40%), QBER=28.72%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 45: qubits=352, kept=180 (~51.14%), QBER=27.78%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 46: qubits=352, kept=163 (~46.31%), QBER=23.93%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 47: qubits=352, kept=173 (~49.15%), QBER=24.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 48: qubits=352, kept=164 (~46.59%), QBER=23.17%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 49: qubits=352, kept=158 (~44.89%), QBER=24.68%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 50: qubits=352, kept=169 (~48.01%), QBER=26.04%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Failed to gather enough key bits within max rounds. Using whatever collected, may cause encryption failure.
+Encryption error: Not enough key bits: need 176, have 0
+[Login Secure Exchange Retry 2]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=178 (~50.57%), QBER=24.16%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 2: qubits=352, kept=170 (~48.30%), QBER=28.82%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 3: qubits=352, kept=179 (~50.85%), QBER=27.37%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 4: qubits=352, kept=175 (~49.72%), QBER=19.43%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 5: qubits=352, kept=167 (~47.44%), QBER=23.35%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 6: qubits=352, kept=175 (~49.72%), QBER=23.43%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 7: qubits=352, kept=176 (~50.00%), QBER=23.30%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 8: qubits=352, kept=167 (~47.44%), QBER=16.17%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 9: qubits=352, kept=169 (~48.01%), QBER=23.08%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 10: qubits=352, kept=168 (~47.73%), QBER=24.40%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 11: qubits=352, kept=171 (~48.58%), QBER=23.98%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 12: qubits=352, kept=181 (~51.42%), QBER=24.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 13: qubits=352, kept=184 (~52.56%), QBER=27.03%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 14: qubits=352, kept=175 (~49.72%), QBER=26.29%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 15: qubits=352, kept=177 (~50.28%), QBER=26.55%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 16: qubits=352, kept=180 (~51.14%), QBER=32.22%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 17: qubits=352, kept=186 (~52.84%), QBER=21.51%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 18: qubits=352, kept=181 (~51.42%), QBER=26.52%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 19: qubits=352, kept=174 (~49.43%), QBER=22.41%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 20: qubits=352, kept=158 (~44.89%), QBER=21.52%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 21: qubits=352, kept=188 (~53.41%), QBER=25.53%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 22: qubits=352, kept=173 (~49.15%), QBER=28.90%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 23: qubits=352, kept=177 (~50.28%), QBER=33.33%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 24: qubits=352, kept=176 (~50.00%), QBER=30.68%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 25: qubits=352, kept=184 (~52.27%), QBER=26.63%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 26: qubits=352, kept=165 (~46.88%), QBER=24.85%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 27: qubits=352, kept=184 (~52.56%), QBER=24.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 28: qubits=352, kept=183 (~51.99%), QBER=29.51%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 29: qubits=352, kept=173 (~49.15%), QBER=22.54%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 30: qubits=352, kept=186 (~52.84%), QBER=24.19%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 31: qubits=352, kept=170 (~48.30%), QBER=25.88%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 32: qubits=352, kept=159 (~45.17%), QBER=22.64%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 33: qubits=352, kept=173 (~49.15%), QBER=24.28%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 34: qubits=352, kept=177 (~50.28%), QBER=27.68%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 35: qubits=352, kept=177 (~50.28%), QBER=24.29%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 36: qubits=352, kept=184 (~52.27%), QBER=24.46%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 37: qubits=352, kept=174 (~49.43%), QBER=25.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 38: qubits=352, kept=183 (~51.99%), QBER=21.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 39: qubits=352, kept=180 (~51.14%), QBER=26.67%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 40: qubits=352, kept=179 (~50.85%), QBER=27.93%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 41: qubits=352, kept=176 (~50.00%), QBER=26.70%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 42: qubits=352, kept=172 (~48.86%), QBER=23.84%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 43: qubits=352, kept=193 (~54.83%), QBER=20.73%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 44: qubits=352, kept=183 (~51.99%), QBER=27.32%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 45: qubits=352, kept=175 (~49.72%), QBER=30.86%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 46: qubits=352, kept=195 (~55.40%), QBER=22.05%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 47: qubits=352, kept=160 (~45.45%), QBER=24.38%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 48: qubits=352, kept=178 (~50.57%), QBER=25.84%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 49: qubits=352, kept=167 (~47.44%), QBER=25.15%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Round 50: qubits=352, kept=181 (~51.42%), QBER=27.62%, eve_detected=True
+  Discarding round due to high QBER (possible Eve).
+Failed to gather enough key bits within max rounds. Using whatever collected, may cause encryption failure.
+Encryption error: Not enough key bits: need 176, have 0
+[Security] Login blocked due to failed key establishment (QKD).

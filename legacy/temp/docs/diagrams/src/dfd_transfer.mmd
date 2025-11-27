@@ -1,0 +1,12 @@
+flowchart LR
+  U[User] --> T[POST /transfer]
+  T --> S[Session Check]
+  S --> Q3[secure_exchange TRANSFER_REQUEST]
+  Q3 -->|key ok| TXN[Validate + Post Transaction]
+  TXN --> ORM[SQLAlchemy] --> DB[(SQLite)]
+  TXN --> ENC2[secure_exchange TRANSFER_CONFIRM]
+  ENC2 --> RESP[200 + Success]
+  Q3 -->|key short| BLK[Strict Block + Logout]
+  BLK --> RESP_FAIL[403 Denied]
+  RESP --> U
+  RESP_FAIL --> U

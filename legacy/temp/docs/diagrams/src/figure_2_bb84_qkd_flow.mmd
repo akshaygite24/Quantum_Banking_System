@@ -1,0 +1,25 @@
+sequenceDiagram
+  participant Alice
+  participant Eve
+  participant Bob
+
+  Alice->>Bob: Send photons (random bits, random bases)
+  Note over Alice,Bob: Quantum channel
+
+  Eve-->>Bob: Intercept-resend attempt (adds errors)
+  Note over Eve,Bob: Eve is optional attacker
+
+  Bob->>Bob: Measure with random bases
+
+  Alice->>Bob: Publicly announce bases (classical)
+  Bob->>Alice: Reveal matching positions (classical)
+  Alice->>Bob: Sifting to raw key
+
+  Alice->>Bob: Sample subset to estimate QBER
+  alt QBER <= threshold
+    Alice->>Bob: Error correction
+    Alice->>Bob: Privacy amplification
+    Note over Alice,Bob: Final shared secret key
+  else QBER > threshold
+    Alice->>Bob: Abort session
+  end

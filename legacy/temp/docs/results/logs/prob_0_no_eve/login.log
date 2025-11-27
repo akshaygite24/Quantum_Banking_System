@@ -1,0 +1,95 @@
+
+--- login run 01 @ 2025-10-09 14:56:41 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=186 (~52.84%), QBER=0.00%, eve_detected=False
+Plaintext: LOGIN:alice:1760002001
+Ciphertext (hex): bc6079713504043d068a81b1802471d493bd934bf2b8
+Decrypted: LOGIN:alice:1760002001
+
+--- login run 02 @ 2025-10-09 14:56:42 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=156 (~44.32%), QBER=0.00%, eve_detected=False
+Round 2: qubits=64, kept=39 (~60.94%), QBER=0.00%, eve_detected=False
+Plaintext: LOGIN:alice:1760002002
+Ciphertext (hex): 606683a69ec071bf59724ba1851b5b85baa52c0df606
+Decrypted: LOGIN:alice:1760002002
+
+--- login run 03 @ 2025-10-09 14:56:42 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=166 (~47.16%), QBER=0.00%, eve_detected=False
+Round 2: qubits=64, kept=41 (~64.06%), QBER=0.00%, eve_detected=False
+Plaintext: LOGIN:alice:1760002002
+Ciphertext (hex): b22c1dbbf61f8cc09d3d72e814cc0875a0bf6e95a00d
+Decrypted: LOGIN:alice:1760002002
+
+--- login run 04 @ 2025-10-09 14:56:42 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=168 (~47.73%), QBER=0.00%, eve_detected=False
+Round 2: qubits=64, kept=35 (~54.69%), QBER=0.00%, eve_detected=False
+Plaintext: LOGIN:alice:1760002002
+Ciphertext (hex): 1b06b2daf133d8a35deccb1f9c8d385388e3449a890c
+Decrypted: LOGIN:alice:1760002002
+
+--- login run 05 @ 2025-10-09 14:56:42 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=177 (~50.28%), QBER=0.00%, eve_detected=False
+Plaintext: LOGIN:alice:1760002002
+Ciphertext (hex): 29bd2ad4e08dfa3d3b5d1911c25ec39b4bb16039a26e
+Decrypted: LOGIN:alice:1760002002
+
+--- login run 06 @ 2025-10-09 14:56:42 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=183 (~51.99%), QBER=0.00%, eve_detected=False
+Plaintext: LOGIN:alice:1760002002
+Ciphertext (hex): 03edbdd3dd2a3a904d87abfa0e3e5d8cdab56f918c80
+Decrypted: LOGIN:alice:1760002002
+
+--- login run 07 @ 2025-10-09 14:56:42 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=184 (~52.56%), QBER=0.00%, eve_detected=False
+Plaintext: LOGIN:alice:1760002002
+Ciphertext (hex): b0a7a123096452811b0ce4b3d8d0718ff8def370d771
+Decrypted: LOGIN:alice:1760002002
+
+--- login run 08 @ 2025-10-09 14:56:43 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=172 (~48.86%), QBER=0.00%, eve_detected=False
+Round 2: qubits=64, kept=35 (~54.69%), QBER=0.00%, eve_detected=False
+Plaintext: LOGIN:alice:1760002003
+Ciphertext (hex): 43b2d3a99bd01a0776c95b078130fe23ea51aae984d7
+Decrypted: LOGIN:alice:1760002003
+
+--- login run 09 @ 2025-10-09 14:56:43 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=181 (~51.42%), QBER=0.00%, eve_detected=False
+Plaintext: LOGIN:alice:1760002003
+Ciphertext (hex): 83419fe8a9c254fde3c6df97a5b497c8ab52530fb649
+Decrypted: LOGIN:alice:1760002003
+
+--- login run 10 @ 2025-10-09 14:56:43 ---
+[Login] attempt for 'alice': OK
+[Login Secure Exchange]
+Gathering key bits for 176 bits of plaintext...
+Round 1: qubits=352, kept=172 (~48.86%), QBER=0.00%, eve_detected=False
+Round 2: qubits=64, kept=32 (~50.00%), QBER=0.00%, eve_detected=False
+Plaintext: LOGIN:alice:1760002003
+Ciphertext (hex): a056ddbaa705ca86f8cd1cc37ac1ac90e60176063fc4
+Decrypted: LOGIN:alice:1760002003

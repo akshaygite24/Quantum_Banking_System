@@ -1,0 +1,11 @@
+flowchart TD
+  A[Inputs:<br/>- n_qubits<br/>- eve_present bool<br/>- eve_prob p<br/>- threshold tau={{ threshold | default(0.11) }}<br/>- need_bits<br/>- max_rounds={{ max_rounds | default(50) }}] --> BR[bb84_round]
+  BR -->|kept_fraction~0.5,<br/>qber=errors/kept| DET{qber > tau?}
+  DET -- No --> TAKE[Accumulate sifted bits]
+  DET -- Yes --> DISC[Discard round]
+  TAKE --> REM{collected >= need_bits<br/>or rounds==max_rounds?}
+  DISC --> REM
+  REM -- No --> NR[compute n_qubits] --> BR
+  REM -- Yes --> OTP[otp_xor plaintext,key_bits]
+  OTP --> ERR[Not enough key bits]
+  OTP --> OK[Ciphertext + Decrypt OK]

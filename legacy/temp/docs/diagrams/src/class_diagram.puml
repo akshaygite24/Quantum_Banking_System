@@ -1,0 +1,50 @@
+@startuml
+' Quantum Banking System - Class Diagram
+hide circle
+skinparam classAttributeIconSize 0
+
+class User {
+  +id: Integer
+  +username: String
+  -password_hash: String
+  +set_password(password: str)
+  +check_password(password: str): bool
+}
+
+class Account {
+  +id: Integer
+  +account_no: String
+  +balance: Float
+  +user_id: Integer
+}
+
+class Transaction {
+  +id: Integer
+  +from_account_id: Integer
+  +to_account_id: Integer
+  +amount: Float
+  +created_at: DateTime
+}
+
+class CryptoService {
+  +secure_exchange(message: str, eve: bool, eve_prob: float) : (cipher_hex: str, key_bits: str, logs: list[str])
+}
+
+User "1" -- "*" Account : owns >
+Account "1" -- "*" Transaction : from_account (optional)
+Account "1" -- "*" Transaction : to_account (optional)
+
+package "Flask/SQLAlchemy" {
+  class DB <<framework>>
+}
+
+User .. DB
+Account .. DB
+Transaction .. DB
+CryptoService ..> DB : none (stateless)
+
+note right of CryptoService
+  Implemented in `app/services/crypto.py`
+  Simulates BB84 + OTP for logging
+end note
+@enduml
